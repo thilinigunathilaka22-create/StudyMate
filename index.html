@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+
+          content="width=device-width, initial-scale=1.0">
+
+    <title>StudyMate - Study Planner</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <header>
+
+        <h1>StudyMate</h1>
+
+        <p>Plan Better. Study Smarter.</p>
+
+    </header>
+
+    <nav>
+
+        <a href="#home">Home</a>
+
+        <a href="#planner">Study Planner</a>
+
+        <a href="#subjects">Subjects</a>
+
+        <a href="#tips">Study Tips</a>
+
+        <a href="#contact">Contact</a>
+
+    </nav>
+
+    <main id="home">
+
+        <h2>Welcome to StudyMate!</h2>
+
+        <p>
+
+            Organize your studies and achieve your goals.
+
+            StudyMate helps students plan their study time
+
+            and manage their tasks easily.
+
+        </p>
+
+    </main>
+    <section id="planner" class="planner">
+    <h2>My Study Planner</h2>
+
+    <p>Add your study tasks and manage your progress.</p>
+
+    <form id="taskForm">
+        <input
+            type="text"
+            id="taskInput"
+            placeholder="Enter your study task"
+            required
+        >
+
+        <button type="submit">Add Task</button>
+    </form>
+
+    <ul id="taskList"></ul>
+
+    <p id="progress">Completed Tasks: 0</p>
+</section>
+<section id="subjects" class="content-section">
+    <h2>My Subjects</h2>
+    <input
+    type="text"
+    id="subjectSearch"
+    placeholder="Search your subjects..."
+>
+    <p>Manage your academic subjects.</p>
+
+    <div class="subject-container">
+        <div class="subject-card">
+            <h3>Business Management</h3>
+            <p>Learn management principles and business strategies.</p>
+        </div>
+
+        <div class="subject-card">
+            <h3>Human Resource Management</h3>
+            <p>Understand employee management and development.</p>
+        </div>
+
+        <div class="subject-card">
+            <h3>Information Technology</h3>
+            <p>Improve your computer and technology knowledge.</p>
+        </div>
+    </div>
+</section>
+<section id="tips" class="content-section">
+    <h2>Study Tips</h2>
+
+    <div class="tips-container">
+        <div class="tip-card">
+            <h3>1. Create a Study Schedule</h3>
+            <p>Plan your daily study activities.</p>
+        </div>
+
+        <div class="tip-card">
+            <h3>2. Take Short Breaks</h3>
+            <p>Take regular breaks to improve concentration.</p>
+        </div>
+
+        <div class="tip-card">
+            <h3>3. Avoid Distractions</h3>
+            <p>Keep your phone away while studying.</p>
+        </div>
+
+        <div class="tip-card">
+            <h3>4. Revise Regularly</h3>
+            <p>Review your lessons to remember important information.</p>
+        </div>
+    </div>
+</section>
+<section id="contact" class="content-section">
+    <h2>Contact Us</h2>
+    <p>Send us your feedback or questions.</p>
+
+    <form id="contactForm">
+        <input
+            type="text"
+            id="contactName"
+            placeholder="Your Name"
+            required
+        >
+
+        <input
+            type="email"
+            id="contactEmail"
+            placeholder="Your Email"
+            required
+        >
+
+        <textarea
+            id="contactMessage"
+            placeholder="Your Message"
+            required
+        ></textarea>
+
+        <button type="submit">Send Message</button>
+    </form>
+
+    <p id="contactResponse"></p>
+</section>
+
+<footer>
+    <p>&copy; 2026 StudyMate. All Rights Reserved.</p>
+</footer>
+
+    <script src="script.js"></script>
+    
+    
+</body>
+
+</html>
